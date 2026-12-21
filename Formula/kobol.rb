@@ -15,26 +15,26 @@
 class Kobol < Formula
   desc "A modern COBOL-inspired language for the JVM (native compiler)"
   homepage "https://github.com/kobol-lang/kobol"
-  version "0.1.5"
+  version "0.1.6"
   license "Apache-2.0"
 
   on_macos do
     # Apple Silicon only. Intel Macs: use the fat JAR (any JVM 21+).
     on_arm do
       url "https://github.com/kobol-lang/kobol/releases/download/v#{version}/kobol-macos-arm64.tar.gz"
-      sha256 "6f3abdd865a12acced90ec1ac8a9ab0b61eb923c8cdf1d92b3bf82175849c112"
+      sha256 "b3ba35dcf6b31899bae6d5c5de1abfd72b2b3e55ea9169ba2a3332049ba972dd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kobol-lang/kobol/releases/download/v#{version}/kobol-linux-aarch64.tar.gz"
-      sha256 "8f0bb74869739643d626e6d2174416745052e84b7b46379e8a7a9698c2228c78"
+      sha256 "ae70417d6be3c309481068eb3b23406911733a75d106a670666c906f5c5c1462"
     end
 
     on_intel do
       url "https://github.com/kobol-lang/kobol/releases/download/v#{version}/kobol-linux-x86_64.tar.gz"
-      sha256 "c68ec79db80e4c3cea71ed96647cb75ab4dfb9961258b95f81878eacdf481c8b"
+      sha256 "a3633153d886e1deb6ac93f6980db50faf4c35e3ed879d6974f973bca8d44ef2"
     end
   end
 
