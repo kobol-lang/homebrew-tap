@@ -1,12 +1,12 @@
 # Template for kobol-lang/homebrew-tap.
-# The release workflow stamps 0.1.6 and 3b803d1d4814927c31d17046b6ba8139bb2494a4da33b6bd4d28de35471b0942.
+# The release workflow stamps 0.1.7 and 342d7ea47dd4bcf61ba3fb603a6b7d3038f892099438404c76c42490e4d09612.
 class Kobol17 < Formula
   desc "Kobol Compact CLI targeting Java 17 bytecode"
   homepage "https://github.com/kobol-lang/kobol-compact"
-  version "0.1.6"
+  version "0.1.7"
   license "Apache-2.0 OR EPL-2.0"
   url "https://github.com/kobol-lang/kobol-compact/releases/download/v#{version}/kobol-17-#{version}.zip"
-  sha256 "3b803d1d4814927c31d17046b6ba8139bb2494a4da33b6bd4d28de35471b0942"
+  sha256 "342d7ea47dd4bcf61ba3fb603a6b7d3038f892099438404c76c42490e4d09612"
 
   depends_on "openjdk@17"
 
